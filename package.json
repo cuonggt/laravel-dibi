@@ -26,7 +26,7 @@
         "postcss": "^8.5.26",
         "splitpanes": "^3.1.0",
         "tailwindcss": "^4.3.3",
-        "vite": "^8.3.4",
+        "vite": "^8.4.4",
         "vue": "^3.5.41",
         "vue-json-pretty": "^2.4.0",
         "vue-router": "^4.3.0",
